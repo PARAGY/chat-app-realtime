@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat App</title>
+  <script src="https://cdn.jsdelivr.net/npm/@joeattardi/emoji-button@4.6.2/dist/index.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f0f0f0; }
+    #chat { list-style-type: none; padding: 10px; max-height: 80vh; overflow-y: scroll; }
+    #chat li { padding: 10px; margin: 5px; background: white; border-radius: 5px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    form { display: flex; padding: 10px; background: #fff; position: fixed; bottom: 0; width: 100%; box-shadow: 0 -1px 3px rgba(0,0,0,0.1); }
+    input { flex: 1; padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 5px; }
+    button { margin-left: 10px; padding: 10px 15px; border: none; background: #4CAF50; color: white; border-radius: 5px; cursor: pointer; }
+    #emoji-btn { font-size: 20px; background: none; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <ul id="chat"></ul>
+
+  <form id="form">
+    <button type="button" id="emoji-btn">😊</button>
+    <input id="input" autocomplete="off" placeholder="Type a message..." />
+    <button type="submit">Send</button>
+  </form>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
